@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Rickroll</title>
+</head>
+<body>
+
+<h1>Hello User!</h1>
+<p>This is something cool, you need to see it.</p>
+
+<button id="start">Watch Video</button>
+
+<iframe id="rick" 
+   src="" 
+   width="560" 
+   height="384" 
+   frameborder="0" 
+   allow="autoplay"
+   allowfullscreen>
+</iframe>
+
+<script>
+document.getElementById("start").addEventListener("click", function() {
+   document.getElementById("rick").src = 
+      "https://archive.org/embed/Rick_Astley_Never_Gonna_Give_You_Up?autoplay=1";
+});
+</script>
+
+</body>
+</html>
